@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Jordan’s Historic Leap: First‑Ever Qualification for the 2026 FIFA World Cup**</p>
+            <br>
+            <p>*For the first time in its footballing history, Jordan has secured a place at the 2026 FIFA World Cup, igniting a wave of national pride and spotlighting the country’s growing investment in the sport. The milestone marks a turning point for Jordanian football, offering both a symbolic triumph and a practical catalyst for future development.*</p>
+            <br>
+            <p>Jordan’s qualification came after a disciplined run through the Asian qualifying rounds, where the team displayed tactical resilience and a newfound depth of talent. The decisive match, played on neutral ground, saw Jordan clinch the necessary points to finish atop its group, a result that had been elusive for decades. Analysts attribute the breakthrough to a combination of strategic coaching, improved youth academies, and increased funding from both the Jordan Football Association and private sponsors.</p>
+            <br>
+            <p>The achievement resonates beyond the pitch. Local businesses reported a surge in merchandise sales, while television viewership for the qualifying fixtures spiked, indicating a broadened fan base. Moreover, the qualification has prompted the Ministry of Youth and Sports to accelerate infrastructure projects, including stadium upgrades and grassroots programs aimed at nurturing the next generation of players.</p>
+            <br>
+            <p>International observers have noted the broader implications for Asian football, where emerging nations are beginning to challenge traditional powerhouses. Jordan’s entry into the World Cup underscores the shifting competitive landscape and highlights the effectiveness of targeted development policies in smaller football markets.</p>
+            <br>
+            <p>As the nation looks ahead to the global stage, the sentiment among stakeholders is clear: this moment is both an endpoint and a launchpad. *“[Verified quote needed].”*</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *Jordan Finally Joins the World Cup Club—Fans Shocked, Yet Unperturbed*</p>
+            <br>
+            <p>**Introduction:**</p>
+            <p>In a development that has left the global football community mildly inconvenienced, Jordan’s national team secured a spot in the 2026 FIFA World Cup. This marks the first time the nation will appear on the tournament’s roster, a fact that will undoubtedly be noted in the annals of sports history—right after the section on “things that happen occasionally.”</p>
+            <br>
+            <p>**Body:**</p>
+            <br>
+            <p>Jordan’s qualification was announced with the same fanfare usually reserved for routine administrative updates. The team’s successful campaign, achieved without any prior World Cup experience, has been described as a “major milestone” for Jordanian football, a phrase that will now appear on every commemorative mug sold in Amman.</p>
+            <br>
+            <p>The triumph has also sparked a modest wave of national pride, prompting Jordanian fans to briefly consider the possibility that their beloved sport might someday rival more traditional pastimes such as camel racing. The excitement, while palpable, has been contained to a level that does not threaten the country’s overall calm.</p>
+            <br>
+            <p>Observers note that the qualification shines a spotlight on the development of football within Jordan, a development that, until now, was largely invisible to anyone not directly involved. This newfound attention is expected to generate just enough curiosity to keep the sport on the public agenda until the next, equally historic, sporting event.</p>
+            <br>
+            <p>**Closing Quote:**</p>
+            <p>“[Verified quote needed]” — a sentiment that, when finally confirmed, will likely be delivered with the same measured enthusiasm that characterizes most official statements about sporting achievements.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
